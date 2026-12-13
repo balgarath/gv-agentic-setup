@@ -1,0 +1,16 @@
+{
+  "_what": "Merge this hooks block into your own settings.json (user-level settings file). Replace <path-to-this-folder> with the absolute path of the folder you copied hooks/ into. Needs Node.js on PATH.",
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"<path-to-this-folder>/hooks/context-warning.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}

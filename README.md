@@ -1,6 +1,6 @@
 # gv-agentic-setup
 
-An AI agent setup you can borrow from: the patterns that run my business, written so your own agent can read them & help you build a setup fitted to your work.
+An AI agent setup you can borrow from: the patterns that run my setup, written so your own agent can read them & help you build a setup fitted to your work.
 
 ## What's in this repo
 

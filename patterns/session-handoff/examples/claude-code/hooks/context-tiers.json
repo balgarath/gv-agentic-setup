@@ -1,0 +1,7 @@
+{
+  "_why": "Main-session context tiers, absolute tokens, never a % of the window. Read by hooks/context-warning.js on each genuine user prompt; the highest tier reached prints its line, {k} = tokens in K. These are one setup's values, chosen for a very large window; set your own where your sessions degrade.",
+  "main": [
+    { "at": 150000, "line": "Context ~{k}: start finding a good handoff spot." },
+    { "at": 200000, "line": "Context ~{k}: hand off very soon (/handoff)." }
+  ]
+}
