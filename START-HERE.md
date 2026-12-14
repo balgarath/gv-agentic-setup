@@ -6,7 +6,7 @@ Each folder in `patterns/` is one pattern: a technique for working with AI agent
 
 The patterns come from one person's setup. Your user has different tools, different work and different limits. Do not copy a pattern in as it is. Ask, then build a version that fits them.
 
-Every pattern works by itself. Some cards have a "Goes well with" section that suggests others. None of those is required, so get one working before you offer the next.
+Every pattern works by itself, so get one working before you offer the next.
 
 Some patterns form a package. [PACKAGES.md](PACKAGES.md) lists them with a build order. Every part still works alone, so read it only if your user asks for the whole set.
 

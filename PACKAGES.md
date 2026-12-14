@@ -6,8 +6,9 @@ To build a whole package, read each part's card in the order given. Apply the st
 
 ## gv-core
 
-The base setup for working with an AI agent: a clean finish.
+The base setup for working with an AI agent: a clean handoff and a clean finish.
 
 1. [Wrap-up and lessons](patterns/wrap-up-and-lessons/CARD.md). An end-of-session checklist, plus folding lessons back into the setup.
+2. [Session handoff](patterns/session-handoff/CARD.md). Replace a long session with a fresh one before it degrades.
 
 Each part works alone and none requires another.

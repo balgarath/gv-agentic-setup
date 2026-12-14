@@ -66,7 +66,7 @@ echo "default=$B remote=[$(git remote)]"
   remote" (`git log origin/...` is fatal there).
 - **Merged branches**, local only:
   `git branch --merged "$B" | grep -E 'claude/|feat/|fix/|worktree-agent-'` and report the list.
-  Delete (`git branch -d <name>`) only the branches this session made, and only after the
+  Delete (`git branch -d <name>`) only the branches this session made (those it created, from its own notes), and only after the
   user says yes. A locked agent worktree's branch reads "merged, harness-owned".
 
 **Still running (row 1c).** List what this session started that has not reported:

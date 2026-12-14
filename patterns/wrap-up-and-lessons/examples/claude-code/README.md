@@ -101,7 +101,7 @@ it as written.
 | `skills/lessons-pass/scripts/light_checks.py` | Cheap checks on one scope and a light-or-heavy recommendation | The start of a triggered pass (`--scope`) |
 | `skills/lessons-pass/scripts/check_values.py` | Fails when the same tuned value appears in more than one file; also reports control characters and dead pointers | After the apply, on every skill and intake file the pass touched |
 | `skills/lessons-pass/scripts/skill_roots.py` | Finds the skill folders; shared by the other scripts | Imported by them |
-| `tests/` | Unit tests for the four scripts | By hand, see "Try it"; by the repo's gate |
+| `tests/` | Unit tests for the four scripts | By hand, see "Try it" |
 
 ## What you must change
 
@@ -110,6 +110,9 @@ it as written.
 | The wrap-up trigger | your `~/.claude/CLAUDE.md` | One line, e.g.: "Every session runs the `session-wrapup` skill before it ends." The skill files themselves go under `~/.claude/skills/` |
 | `<your private remote>`, `<your default branch>`, `<your public noreply address>` | `skills/lessons-pass/local/wiring.md` | Your own values; delete a line that does not apply |
 | `<the command of your mining script, or "none: deposits only">`, `<the command of your measure script, or "none: wc table by hand">` | `skills/lessons-pass/local/wiring.md` | The command if you have such a script, else the quoted "none" text; SKILL.md (Inputs, Net ledger) says what a pass does without one |
+| `<your wrap-up command>`, `<where you mandate it>`, `<whether a hook runs it, or "none">` | `skills/lessons-pass/local/wiring.md` | The command that ends your sessions, where you require it, and whether a hook runs it |
+| `<your config folder, or "none">`, `<the files that belong to the harness and other sessions>`, `<your baselines folder>`, `<your plugins folder>` | `skills/lessons-pass/local/wiring.md` | Your own folders and files; "none" where you have no such folder |
+| `<your classes, one per line>`, `<your global row cap>`, `<your project row cap>` | `skills/lessons-pass/local/wiring.md` | Your must-survive classes, and the row caps of your guard tables |
 | The must-survive classes | `skills/lessons-pass/local/wiring.md` | Ask your user which kinds of rule must never be cut or left to search |
 | `(the user, <date>)`, `(redesign, <date>)`, `(audit, <date>)` | `skills/lessons-pass/MAINTENANCE.md`, `skills/session-wrapup/MAINTENANCE.md` | Your first pass rewrites each line from your user's direction, with the real date and source |
 | Model tiers ("a stronger model", "a cheaper model") | `skills/lessons-pass/references/passes.md` | The models you use for judging and for mechanical work |

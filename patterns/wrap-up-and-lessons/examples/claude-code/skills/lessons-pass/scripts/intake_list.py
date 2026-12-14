@@ -30,7 +30,7 @@ Library skills: every skill in a directory-source plugin marketplace (the source
 repo, never ~/.claude/plugins/cache) is scanned too, listed as `<plugin>:<skill>`.
 Where they are found is `skill_roots.py` in this folder, shared with the other
 scripts. Before it, skills moved into a library vanished from this listing
-(181 open shown as 144).
+(about one open entry in five was not shown).
 
 What counts as an entry: a heading line matching `## <year>-...` (an ISO date, year first).
 The intake files print their own entry format as a literal `## <date> | ...` line, so a

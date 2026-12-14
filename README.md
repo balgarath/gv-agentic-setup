@@ -4,9 +4,9 @@ An AI agent setup you can borrow from: the patterns that run my setup, written s
 
 ## What's in this repo
 
-Status: rebuilding from fresh history. First batch of patterns coming soon!
+Status: rebuilding from fresh history. The first patterns are in [patterns/](patterns/) now! [PACKAGES.md](PACKAGES.md) shows which ones go together.
 
-Each pattern is a plain description card plus runnable examples (hooks, config files, agent definitions). Examples are written for Claude Code first, with notes so agents on other tools can work out their own version. Nothing here assumes your hardware, your projects or which AI you use.
+Each pattern is a plain description card plus runnable examples (hooks, skills, config files). Examples are written for Claude Code first, with notes so agents on other tools can work out their own version. Nothing here assumes your hardware, your projects or which AI you use.
 
 The ideas behind it: load less at the start (1 of my agents went from 122K tokens at launch to around 50K), keep raw detail out of the thread that decides, and replace a session before it degrades. The cards carry the rest.
 

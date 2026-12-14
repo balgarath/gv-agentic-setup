@@ -1,6 +1,6 @@
 # Local wiring for lessons-pass (the owner's conventions)
 
-Delete this folder when sharing the skill. SKILL.md depends on it only for the owner's end-of-session step; without this folder, name your own. The lines below are one setup's wiring with its private values replaced by `<...>` placeholders: put your own in before the first pass.
+This copy is a template. Delete the folder, if it holds your real values, when you share the skill. SKILL.md depends on it only for the owner's end-of-session step; without this folder, name your own. The lines below are a template of your wiring, with `<...>` placeholders: put your own in before the first pass.
 
 - **The deposit trigger** is `<your wrap-up command>`, mandated for every session by
   `<where you mandate it>`. Its intake sweep deposits to each
