@@ -1,0 +1,7 @@
+# Dispatch rules for build and fix work
+
+For the agent that hands out the work. Put these lines where it reads them at the start of every session.
+
+- Build and fix work goes out one stage per dispatch: the dispatch names the stage's disk state (caches, hashes, progress file) and requires a checkpoint hand-back at the stage boundary. The dispatch brief names the stage map - which stages are independent, and the parallel unit inside each stage (for example "Parallel: by <unit>"); independent stages go out as PARALLEL leaf dispatches in one turn or a Workflow; a stage that needs orchestration or outlives the session is a child session, never a nested spawn. (The worst subagent context peaks were monolithic build loops.)
+- Never resume an agent past its second hand-back; brief a fresh agent from disk state instead (one worker was resumed many times and its context grew to several times the usual peak). A maxTurns "partial" return counts as a hand-back.
+- A dispatch whose task runs builds, checks, tests, renders, or data jobs names a time budget per try, stage timings or their baseline file, which files own which parts and which checks read them. Workers running anything over 5 min echo stages to a progress file; check it at the first long launch and every 10 min. A worker that returns a RUN PLAN (12 min or more, or a third long launch) gets a short read of the plan by your stronger model before it is re-dispatched. Stop a worker on a stage that cannot matter, a repeated identical full pass, or double its budget with no report.

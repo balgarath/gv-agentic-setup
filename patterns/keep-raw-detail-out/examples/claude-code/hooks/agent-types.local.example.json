@@ -1,0 +1,15 @@
+{
+  "_why": "Example. Copy to ~/.claude/hooks/agent-types.local.json and edit. Your own agent types and your exclusive tools' block markers, merged over the defaults in helper-types.js. Updates to the shipped hooks never touch this file. Absent: defaults only. Present but invalid: every nested spawn from a subagent is denied, so fix it rather than delete it.",
+  "_types": "name: [gets the leaf block, gets the build rules, hand-back cap in chars]",
+  "types": {
+    "doc-writer": [true, false, 3000],
+    "data-builder": [true, true, 1200],
+    "editor-operator": [true, false, 1200]
+  },
+  "_allowedChild": "Leaves a planner (or a granted general-purpose agent) may spawn, with the stamp. Never operator, planner, orchestrator or general-purpose.",
+  "allowedChild": ["doc-writer", "data-builder"],
+  "_leafOnly": "Leaves no subagent may ever spawn: your exclusive-tool operators.",
+  "leafOnly": ["editor-operator"],
+  "_blockMarkers": "Case-insensitive text that marks a nested Agent call as exclusive-tool work; any hit is denied, whatever the grant.",
+  "blockMarkers": ["my-editor cli", "my-editor mcp", "my-editor.lock"]
+}

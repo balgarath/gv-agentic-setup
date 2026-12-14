@@ -1,0 +1,28 @@
+{
+  "_what": "Merge this hooks block into your own settings.json (user-level settings file). Replace <path-to-this-folder> with the absolute path of the folder you copied hooks/ into. Needs Node.js on PATH.",
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash|PowerShell",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"<path-to-this-folder>/hooks/long-run-guard.js\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"<path-to-this-folder>/hooks/build-rules.js\"",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
