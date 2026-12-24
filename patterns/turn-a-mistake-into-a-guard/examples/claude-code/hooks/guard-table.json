@@ -1,0 +1,11 @@
+{
+  "_why": "Guard table. Traps that fire on a tool call. 12 rows max; a project adds up to 5 regex rows in <project>/.claude/guard-rows.json. A row needs the same evidence as a rule: replay numbers in evidence. Read by hooks/command-guard.js through hooks/guard-table.js.",
+  "rows": [
+    { "id": "inline-backslash", "tool": "Bash|PowerShell", "check": "inlineBackslash", "action": "warn",
+      "rule": "Backslashes in an inline script: the Bash tool turns \\\\ into \\ in a heredoc, and Python reads \\U \\b \\d as escapes. Write the script with Write and run it, or use r'...' and forward slashes.",
+      "evidence": "replay: about 54% of hits errored, 46% ran clean; 88% of escape-error calls caught" },
+    { "id": "powershell-case-names", "tool": "PowerShell", "check": "psCaseVars", "action": "warn",
+      "rule": "PowerShell variable names ignore case: $b and $B are one variable. Rename one.",
+      "evidence": "replay: 6 hits, all real collisions, 2 errored, 4 ran clean" }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "_why": "Sample rows. The hook does not read this file. coauthor-trailer is one user's preference: put yours here. slash-arg-rewrite fits one shell only (see the README). To switch a row on, copy it into guard-table.json.",
+  "rows": [
+    { "id": "coauthor-trailer", "tool": "Bash|PowerShell", "in": "commit-message", "pattern": "co-authored-by", "flags": "i", "action": "deny",
+      "rule": "No Co-Authored-By trailer in any commit message; the user's CLAUDE.md wins over the harness reminder. Commit again without it. A mention of the name in the body also trips this; reword it.",
+      "evidence": "broken twice, commits amended; replay: all hits real, 0 false" },
+    { "id": "slash-arg-rewrite", "tool": "Bash", "in": "outside-heredocs", "pattern": "\\bclaude(?:\\.exe)?\\b[^\\n|;&]*\\s-p\\s+[\"']?/", "unless": "MSYS_NO_PATHCONV", "action": "warn",
+      "rule": "Git Bash rewrites an argument starting with / into C:/Program Files/Git/...: prefix MSYS_NO_PATHCONV=1, or run claude -p from PowerShell.",
+      "evidence": "replay: 2 hits, both the trap, 0 false" }
+  ]
+}
