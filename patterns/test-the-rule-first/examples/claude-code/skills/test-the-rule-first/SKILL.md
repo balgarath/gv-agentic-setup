@@ -127,6 +127,8 @@ early is the only thing you undo (inference, untested).
 Write skill before testing? Delete it. Start over.
 Edit skill without testing? Same violation.
 
+("Delete" here means only the draft of the new skill you are building now. Never delete a file of your user's without their yes.)
+
 **No exceptions:**
 - Not for "simple additions"
 - Not for "just adding a section"
@@ -201,11 +203,15 @@ Run pressure scenario with subagent WITHOUT the skill. Document exact behavior:
 
 This is "watch the test fail" - you must see what agents naturally do before writing the skill.
 
+(No failure? Write no rule, or leave the present rule as it is. But if your user has seen the mistake many times, one passing run is not the answer. Make the task closer to a real case and repeat, up to 5 fresh runs. If any run fails, that is the baseline, and you run with the skill as many times. If all pass, write no rule now and tell your user. Repeating is inference, untested.)
+
 ### GREEN: Write Minimal Skill
 
 Write skill that addresses those specific rationalizations. Don't add extra content for hypothetical cases.
 
 Run same scenarios WITH skill. Agent should now comply.
+
+(A criterion failed? Revise the skill and run again. A note for a later edit is not enough. Do not call the skill tested until it passes.)
 
 ### REFACTOR: Close Loopholes
 
