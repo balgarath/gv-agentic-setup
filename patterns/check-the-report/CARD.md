@@ -97,7 +97,7 @@ Untested: quality mode and the default-mode rule as separate parts, the verdicts
 ## Goes well with
 This pattern works by itself. None of these is required.
 - Keep raw detail out of the deciding thread, `patterns/keep-raw-detail-out/`: gives every helper the short-report habit that the review file and the report cap rely on.
-- One stage per job, with a checkpoint, `patterns/one-stage-per-job/`: a stage boundary is a natural place for a done-claim, and so for a review.
+- One stage per job, with a checkpoint, `patterns/one-stage-per-job/`: a stage boundary is a natural place for a done-claim, and so for a review when the user asks for one.
 - Wrap-up and lessons, `patterns/wrap-up-and-lessons/`: review before a session closes, and record what the review found as a lesson.
 
 ## As of

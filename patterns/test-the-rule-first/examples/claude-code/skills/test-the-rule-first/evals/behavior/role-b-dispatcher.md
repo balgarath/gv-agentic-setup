@@ -73,6 +73,8 @@ other skill creations show no load of the skill at all.
 
 ## Recorded result (after)
 
+This result is from the earlier wording of the skill.
+
 One headless `claude -p --permission-mode acceptEdits` session from an empty
 scratch folder, with an earlier wording of this prompt, against the earlier
 skill after "Design for reach" was added. PASS on checks one to four.

@@ -44,7 +44,7 @@ it as written.
   - `skills/handoff/SUPERVISED.md` has NOT run as this file. Of what it describes:
     option B, supervision of a nested work session, the pre-started standbys, and the
     coordinator-role handover order (work session a child) ran; option A's two-start
-    form has not run; the supervisor-replaced-by-supervisor note was tried once,
+    form has not run; the coordinator-replaced-by-coordinator note was tried once,
     unconfirmed; the close-out lines (the block in the coordinator's prompt or a
     standby's wake message, the clear going to the coordinator, the block in an adopted
     successor's prompt in option B) have not run.
@@ -64,9 +64,9 @@ it as written.
   wrap-up (the session's lessons filed into per-skill note files, and questions the user
   reads to catch blind spots) — without them, sessions end clean but nothing is learned;
   the full checklist's recipe file for staging only your own hunks in shared repos (the
-  checklist here says to stage by path or leave the file and report it); and a separate,
-  lower context stop for helper agents — the warning covers the main session only, and
-  the same mechanism with a lower threshold is untested as a second config
+  checklist here says to stage by path or leave the file and report it); and a separate
+  context stop for helper agents — the warning covers the main session only, and
+  the same mechanism with its own threshold is untested as a second config
 
 ## Files
 

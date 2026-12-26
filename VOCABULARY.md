@@ -20,10 +20,10 @@ What the patterns mean by these words. Your tool may use other names, so match o
 ## Splitting up work
 
 - **Orchestrator**: the agent that talks to the user, decides what happens next and hands out tasks. It keeps its own context for decisions and leaves the detailed work to others. Your tool may call it the main or lead agent.
-- **Leaf**: a helper agent that gets one task, does it itself and reports back. It does not start helpers of its own. Your tool may call it a subagent, a worker or a background task.
-- **Helper**: an agent a session starts to do one task and report back. It belongs to the session that started it. This is the leaf, seen from the session that starts it.
-- **Dispatch**: giving a task to a leaf, and the message that does it. The message has to carry everything the leaf needs, because a leaf usually can't see the conversation it came from.
-- **Report**: the short message a leaf sends back when it is done. It has the result and where to find the details, not the details themselves.
+- **Leaf**: one kind of helper. It gets one task, does it itself and reports back. It does not start helpers of its own. Your tool may call it a subagent, a worker or a background task.
+- **Helper**: an agent a session starts to do one task and report back. It belongs to the session that started it. Most helpers are leaves. A pattern may let one kind of helper start leaves.
+- **Dispatch**: giving a task to a helper, and the message that does it. The message has to carry everything the helper needs, because a helper usually can't see the conversation it came from.
+- **Report**: the short message a helper sends back when it is done. It has the result and where to find the details, not the details themselves.
 - **Exclusive tool**: a program that only one agent can safely drive at a time, because two would collide. The Unity Editor is one example. Another is any program an agent runs by controlling the desktop, since there is only one mouse and keyboard.
 - **Exclusive-tool work**: a task that drives an exclusive tool. One agent does all of it, never hands part of it on, and anyone else who needs the tool waits for their turn.
 - **Lane**: one stream of work with its own goal and its own files, usually in its own session. Lanes can run side by side when they don't change the same things. A helper lane is the same idea inside one session: one parallel stream of helper work. Your tool may call this a track or a parallel task.
@@ -60,7 +60,7 @@ What the patterns mean by these words. Your tool may use other names, so match o
 - **Remote**: another copy of the repository that commits are pushed to, usually on a host.
 - **Remote-tracking branch**: your repository's local record of where a branch on a remote stood at the last contact.
 - **Structured output**: results in a fixed format that a program can read, such as JSON.
-- **Allow-list**: the scanner's list of matches it is told to ignore.
+- **Allow-list**: a list of what an automatic check lets through. For the secret scanner, the matches it is told to ignore. For helpers, the leaf types a helper may start.
 
 ## Testing a rule
 

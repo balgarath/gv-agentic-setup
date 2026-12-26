@@ -2,32 +2,30 @@
 
 This is one working version of the pattern in [CARD.md](../../CARD.md), written for Claude Code. Read it for the mechanics and the wording. Ask your user before adapting any of it, and build the version that fits them. Where an instruction or message already fits, keep it as written.
 
-**Credit.** The skill is adapted from the skill about writing skills in Superpowers by Jesse Vincent (obra/superpowers, MIT licence). The licence text is in `skills/test-the-rule-first/LICENSE.txt` and must stay with the skill. Most of the wording is upstream's. Added on top of it: the sections "Design for reach" and "Writing the Description" in `SKILL.md`, the sentence about audit-driven edits in its overview, the note on edits under the Iron Law, the sentence about a baseline that can read the design note in the testing reference, short notes that explain a term, say when a step does not apply (such as "(leave it out if there is no sibling skill)"), point to another section or say which results are upstream's, the notes on what "delete" covers, on a failed criterion and on repeating a passing baseline, four checklist lines (reach table, behaviour test per role, copy source or gate, behaviour tests re-run), everything under `evals/`, and `instructions-snippet.md`.
-
 - **Harness:** Claude Code
-- **Tested as of:** 2026-12-24
-- **What was run:** file by file:
-  - `skills/test-the-rule-first/SKILL.md` and the two files under `references/`: the original, longer skill ran in real sessions, loaded by helpers that built skills. This copy is a cut of it. It was read by path, from a scratch copy in an empty folder, by one helper in the trial below. Parts of the text have changed since that trial: the description section, some checklist lines and the short notes. It has not been installed and loaded by name.
-  - `evals/behavior/role-a-build-worker.md`: run once each way with this sample task, in Claude Code, with helpers on a cheaper model. With the skill: all four criteria pass. Without it: three of four fail. The file records both, and an earlier run with another sample task. One phrase of the brief was reworded after the run. The baseline steps were rewritten after it too, and have not been run as written. One run each is not a measurement.
-  - `evals/behavior/role-b-dispatcher.md`: an earlier wording of the prompt ran once in a headless session and passed. This copy has not been run. In that run the write to the skills folder was denied, and the session wrote to its scratchpad.
+- **Tested as of:** 2026-12-25
+- **What was run:** The skill text was rewritten. Earlier runs used the earlier wording and do not cover this text.
+  - Rewritten text: runs of the role A brief, read by path from a scratch copy, on a cheaper model. Three runs used the first rewritten text, and two passed all four criteria. Then step 3 of "Design for reach" was edited. Three runs used the edited text, and all three passed. Smaller edits made after these runs have not been run. One baseline run without the skill failed three of four. The details are in the role A file. Apart from that, no part of `SKILL.md` or the two files under `references/` has been run, and it has not been installed and loaded by name.
+  - Earlier wording of the skill: a longer predecessor ran in real sessions, loaded by helpers that built skills. A later, shorter wording was read by path, from a scratch copy in an empty folder, by one helper in the role A trial. It was not installed and loaded by name.
+  - `evals/behavior/role-a-build-worker.md`: run once each way with this sample task, in Claude Code, with helpers on a cheaper model. With the earlier wording of the skill: all four criteria pass. Without the skill: three of four fail. An earlier run with another sample task, also on earlier wording, passed. One phrase of the brief was reworded after the run. The baseline steps were rewritten after it too, and have not been run as written. Both helpers carried the report rules of the setup and a line against loading other skills about writing skills. One run each way is not a measurement.
+  - `evals/behavior/role-b-dispatcher.md`: an earlier wording of the prompt ran once in a headless session, against an earlier wording of the skill, and passed. The present prompt has not been run. In that run the write to the skills folder was denied, and the session wrote to its scratchpad.
   - `instructions-snippet.md`: the original line sat in the instructions of a main session. No run has shown a dispatch that followed it.
-  - The pressure scenarios, the wording micro-test and the loophole steps in the skill are upstream's method. No run of them is on record in the setup this copy comes from.
+  - Pressure scenarios, the wording micro-test and the loophole steps: no run of them is on record in this setup.
 - **Runs on:** the files are plain text. The runs above were on one system, and no other was tested. The role B brief uses `git` and the `claude -p` command line.
 - **Needs besides this folder:** Claude Code. `git`, only for the check in the role B brief.
-- **Left out:** the parts of the original about a skill's name, keywords, layout, flowcharts and code examples (the core rules for the description stay), and its quiz for which skill a request loads (so this copy tests that a rule works when loaded, not that it loads). The upstream page on the research behind the pressure types. An upstream test plan that compares four wordings of one instruction. A step that pastes shared rules from a register into new agent files. The routing of a worn-out skill to a separate maintenance skill; here an edit to an old skill follows the same steps as a new one, except that the present skill stays loaded in the baseline. The money figure in one sample scenario, reworded to say that money is being lost.
+- **Left out:** how to choose a skill's name, keywords, layout, flowcharts and code examples (rules for the description stay); a quiz for which skill a request loads (so this copy tests that a rule works when loaded, not that it loads); the research behind the pressure types; the card's table that matches the form of a rule to the failure (the skill gives examples instead); the step that asks the agent how the rule should have been written; a step that pastes shared rules into new agent files; a separate maintenance routine for worn-out skills. An edit to an old skill follows the same steps as a new one, except that the present skill stays loaded in the baseline.
 - **Narrower than the card, so follow the card here:** `evals/behavior/README.md` lets a failed criterion open a note for the next edit, but the card says to revise the rule and run again.
 
 ## Files
 
 | File | What it does | When it runs or loads |
 |---|---|---|
-| `skills/test-the-rule-first/SKILL.md` | The method: role table, baseline run, shortest rule, run again, close loopholes, a checklist, and who runs the tests | When a request matches its description, or a dispatch names it |
-| `skills/test-the-rule-first/references/testing-skills-with-subagents.md` | How to write pressure scenarios, close loopholes and test each type of skill | Read from `SKILL.md` before writing scenarios |
-| `skills/test-the-rule-first/references/bulletproofing.md` | Forms for a rule that agents know and skip: closed loopholes, excuse table, red flags | Read from `SKILL.md` when the baseline failure is a discipline failure |
+| `skills/test-the-rule-first/SKILL.md` | The method: whether a rule is needed, reach table, grading table, baseline run, the rule and its description, the run with the rule, checklist and report | When a request matches its description, or a dispatch names it |
+| `skills/test-the-rule-first/references/build-a-test-task.md` | How to match the test to the rule, add pressure when agents gain by skipping the rule, and avoid testing mistakes | Read from `SKILL.md` before you write the task |
+| `skills/test-the-rule-first/references/fix-a-failing-rule.md` | Comparing wordings, finding why a run failed, blocking a new excuse, a worked illustration and when a rule holds | Read from `SKILL.md` to set the number of runs, to compare wordings, when a run with the rule fails, or on a new excuse |
 | `skills/test-the-rule-first/evals/behavior/README.md` | How the two behaviour tests are run and recorded | You read it before a test run |
 | `skills/test-the-rule-first/evals/behavior/role-a-build-worker.md` | Behaviour test for a helper that builds a skill and cannot spawn: the brief, the grading table, recorded results | You dispatch its brief to a fresh `worker` |
 | `skills/test-the-rule-first/evals/behavior/role-b-dispatcher.md` | Behaviour test for a main session asked to make a skill: the prompt, the grading table, recorded results | You run its prompt in a fresh top-level session |
-| `skills/test-the-rule-first/LICENSE.txt` | The MIT licence of the upstream skill | Never loaded. Keep it with the skill |
 | `instructions-snippet.md` | One line that makes a dispatching session name the skill and say who runs the tests | You paste it into your CLAUDE.md |
 
 ## What you must change
@@ -52,7 +50,7 @@ There is no code, so there is no test command. Run the role A test:
 
 1. Make two empty scratch folders, one for each run.
 2. Dispatch the brief in `evals/behavior/role-a-build-worker.md` to a fresh `worker`: first as the baseline the file describes, with the skill not installed, then as written.
-3. Grade both with the table in that file. Expect the baseline to write only a `SKILL.md`. Expect the run with the skill to write a role table, propose an edit outside the skill file, put scenarios with pass and fail conditions on disk, and report the skill untested.
+3. Grade both with the table in that file. The baseline may write only a `SKILL.md`, or also a notes file with test prompts. Expect the run with the skill to write a role table, propose an edit outside the skill file, put scenarios with pass and fail conditions on disk, and report the skill untested.
 
 If the baseline passes too, the skill adds nothing for that role in your setup. That is a result, not an error.
 

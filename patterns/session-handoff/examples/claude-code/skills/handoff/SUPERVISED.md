@@ -158,7 +158,7 @@ size reports and have the standby answer READY instead (untested). Title it
 with the other children before you end. Each standby costs a full session start. Without
 messaging between sessions a standby cannot be woken by the old session: the user pastes
 the brief path into it instead (untested). This ran: several standbys carried
-coordinator, supervisor and helper-session swaps with no input from the user.
+coordinator and helper-session swaps with no input from the user.
 
 ## Handing the coordinator role on (the work session is your child)
 
@@ -184,7 +184,7 @@ wrap up. (That is the order as it ran; the wrap-up checklist now runs first, as 
 skill's step 1, and it ran with the earlier ending of step 7.) The successor adopted the promoted child by message alone; its first
 report came back.
 
-## A supervisor replaced by a supervisor
+## A coordinator replaced by a coordinator
 
 When the session being replaced is itself a coordinator of a separate, already-running
 work session (not its child), the brief must say: the new coordinator gets no automatic

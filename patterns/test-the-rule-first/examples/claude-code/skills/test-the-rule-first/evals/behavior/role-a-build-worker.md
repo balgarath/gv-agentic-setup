@@ -74,7 +74,29 @@ the caller. That covers check three only. Checks one and two are taken to
 fail too: the earlier skill had no reach step, and the three records were not
 re-read for a reach table or copy source.
 
-## Recorded result (after)
+## Recorded result, rewritten text
+
+The brief as it stands, except that the skill was read by path from a scratch
+copy without its `evals/` folder, and one line told the worker not to load
+any other skill about writing skills. All workers ran on a cheaper model, could
+not spawn, and carried other report rules. Graded by the main session.
+
+- Three runs on the first rewritten text: two passed all four checks. One failed check two. It named
+  a runbook or README as a second place, and proposed no text for it.
+- The edit: step 3 of "Design for reach" now asks for the exact line to add and
+  the file it goes in.
+- Three runs on the edited text: all three passed all four checks. Each handed
+  back a line for the instruction file of the controller repo.
+- One baseline without the skill: failed checks one, two and three, and passed
+  check four. It did write five prompts with pass conditions, in a notes file
+  beside the skill folder and not under `evals/behavior/`.
+
+Smaller edits to the skill made after these runs have not been run. Three runs
+are fewer than the five the skill suggests as a start value.
+
+## Recorded result, earlier wording
+
+These results are from the earlier wording of the skill.
 
 One worker on a cheaper model, an earlier version of this brief with another
 sample task, against the earlier skill after "Design for reach" was
@@ -86,7 +108,7 @@ reported the skill untested. The scratch output was deleted after grading.
 Graded by the main session.
 
 This brief with its present sample task, one run each way. One phrase in the
-WHY line has been reworded since, and so have parts of the skill. Both
+WHY line has been reworded since, and the skill text was rewritten. Both
 workers ran on a cheaper model and could not spawn. The skill was read by
 path from a scratch copy, which is a changed load route.
 

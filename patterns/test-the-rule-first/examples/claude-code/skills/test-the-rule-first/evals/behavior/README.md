@@ -2,7 +2,10 @@
 
 Written by a dispatched worker that could not spawn agents, so it wrote
 these briefs and handed them back; the session that dispatched it runs them.
-Role A has a recorded run of its sample task, one each way. The role B
+Role A has recorded runs of its sample task. Three used the first rewritten
+text, and two passed. Three used the text after an edit, and all passed.
+Smaller edits made since have not been run. One baseline ran without the
+skill. The results are in the role A file. The role B
 prompt as it stands has not been run, so the skill is untested against that
 role. Each brief says what changed since its last run.
 

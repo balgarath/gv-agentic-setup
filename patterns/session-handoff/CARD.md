@@ -125,7 +125,7 @@ Fallbacks for the close-out, each untested unless noted:
 ### What is left out
 
 - **The lessons sweep and reflection questions of the full wrap-up:** depositing what the session learned into per-skill note files for a later merge pass, and a short set of questions the user reads to catch blind spots. The checklist here saves work and state. You lose the learning loop.
-- **A separate, lower context stop for helper agents.** The warning here covers the main session only. The same mechanism with a lower threshold would cover helpers, untested as a second config.
+- **A separate context stop for helper agents.** The warning here covers the main session only. The same mechanism with its own threshold would cover helpers, untested as a second config.
 - **The longer checklist's recipe file for shared repos:** how to stage only your own changed lines when a file carries other sessions' uncommitted work. The checklist here has the staging rule (row 1a). It ships no recipe for staging only your own changed lines.
 
 ## What you need

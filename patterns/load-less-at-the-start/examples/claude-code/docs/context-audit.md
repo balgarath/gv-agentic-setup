@@ -21,7 +21,8 @@ much of it they used, and keeps that context on subject. Dead weight is
 routed so it reaches only the sessions that need it, not deleted; every
 session and subagent keeps a cheap way to get any skill, context or MCP
 server it needs; and the audit checks sufficiency as hard as excess.
-Transcripts are read without asking.
+Transcripts are read without asking once the user has allowed it; ask once and
+record the answer.
 
 ## Running it
 
